@@ -5,4 +5,4 @@ Welcome to the Camel_Repo wiki!
 
 docker container ls
 
-docker rm -f <<container-name>>
+docker rm -f <<Container-Name>>
